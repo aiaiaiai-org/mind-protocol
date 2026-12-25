@@ -10,6 +10,7 @@ on:
       - CLAUDE.md
       - README.md
       - AGENTS.md
+      - REPOSITORY.md
       - mind-repository.yaml
       - protocol.yaml
       - conformance.yaml
@@ -28,6 +29,7 @@ on:
       - CLAUDE.md
       - README.md
       - AGENTS.md
+      - REPOSITORY.md
       - mind-repository.yaml
       - protocol.yaml
       - conformance.yaml
